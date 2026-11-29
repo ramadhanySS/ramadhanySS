@@ -2,7 +2,9 @@
 <h3 align="center">Front-End & Full-Stack Web Developer</h3>
 
 ---
-
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=ramadhanySS&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge" alt="Profile Views" />
+</p>
 <p align="center">
   <a href="mailto:ramadhany1212@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
